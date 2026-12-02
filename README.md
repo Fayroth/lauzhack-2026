@@ -50,7 +50,7 @@ The Python vision sidecar sends eye metrics to the desktop over WebSocket. Nativ
 
 The fatigue engine uses statistical scoring and heuristics. Face landmark estimation uses existing vision components, and the LLM is used for coaching.
 
-## My Contributions
+##  Contributions
 
 **Zyad Tajeddine · Desktop signal processing and hardware integration**
 
